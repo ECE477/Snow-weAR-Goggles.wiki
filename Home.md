@@ -2,4 +2,5 @@
 
 ## References
 [STM32L476 Family Refernece Manual](http://www.se.rit.edu/~swen-563/resources/STM32L476/STM32L476VGT6%20Reference%20manual.pdf)
+
 [HAL Commands](https://www.st.com/resource/en/user_manual/dm00173145-description-of-stm32l4l4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
