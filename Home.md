@@ -6,3 +6,6 @@
 [BNO055 IMU Datasheet](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/downloads)
 
 [HAL Commands](https://www.st.com/resource/en/user_manual/dm00173145-description-of-stm32l4l4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
+
+### BNO055 (IMU)
+https://gitlab.pld.ttu.ee/iotcenter/bno055/blob/master/bno055/Inc/bno055.h
